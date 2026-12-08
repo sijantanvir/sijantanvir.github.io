@@ -288,6 +288,25 @@
 .wg-about #profile .portrait-title h3 {
   font-size: clamp(0.9rem, 1.15vw, 1rem);
   line-height: 1.35;
+  font-weight: 400;
+  color: rgba(0, 0, 0, 0.54);
+}
+
+html.dark .wg-about #profile .portrait-title h3,
+body.dark .wg-about #profile .portrait-title h3,
+.dark .wg-about #profile .portrait-title h3 {
+  color: rgba(255, 255, 255, 0.54);
+}
+
+.author-card .card-subtitle {
+  font-weight: 400;
+  color: rgba(0, 0, 0, 0.54);
+}
+
+html.dark .author-card .card-subtitle,
+body.dark .author-card .card-subtitle,
+.dark .author-card .card-subtitle {
+  color: rgba(255, 255, 255, 0.54);
 }
 
 .wg-about #profile .network-icon .big-icon {
@@ -639,13 +658,13 @@ body.dark .video-preview-close,
 }
 
 /*************************************************
- *  Force Inter as Global Font
+ *  Force Open Sans as Global Font
  **************************************************/
 
 :root {
-  --font-body: "Inter", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
-  --font-heading: "Inter", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
-  --font-nav: "Inter", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Open Sans", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-heading: "Open Sans", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  --font-nav: "Open Sans", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
   --section-divider-color: rgba(0, 0, 0, 0.2);
 }
 

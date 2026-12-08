@@ -6,7 +6,7 @@ active = true
 weight = 31
 
 title = "[Publications](/publications/)"
-subtitle = """*Selected Peer-Reviewed Publications and Preprints*"""
+subtitle = """*Selected Peer-Reviewed Publications*"""
 
 [content]
   page_type = "publication"
