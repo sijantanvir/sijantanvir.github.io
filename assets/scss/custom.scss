@@ -1478,3 +1478,19 @@ html.dark #awards .section-content > ul > li > ul > li {
   padding: 0.18rem 0.38rem;
   font-size: 0.64rem;
 }
+
+/* Let mobile thumbnails size themselves so their fixed desktop flex-basis
+ * does not leave an empty block between the image and publication text. */
+@media (max-width: 767.98px) {
+  #publications.home-publications-cards .pub-list-item-card .pub-card-content {
+    gap: 0.5rem;
+  }
+
+  #publications.home-publications-cards .pub-list-item-card .pub-card-thumb {
+    flex: 0 0 auto;
+    width: 100%;
+    max-width: 320px;
+    margin-top: 0;
+    align-self: center;
+  }
+}
