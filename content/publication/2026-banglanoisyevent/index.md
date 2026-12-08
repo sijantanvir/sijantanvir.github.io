@@ -16,6 +16,7 @@ publication_types:
 - "1"
 
 featured: false
+serial: 1 # Homepage order; higher values appear first.
 
 date: "2026-10-25T00:01:00"
 

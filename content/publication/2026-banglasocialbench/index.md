@@ -17,6 +17,7 @@ publication_types:
 - "1"
 
 featured: false
+serial: 2 # Homepage order; higher values appear first.
 
 date: "2026-03-16T21:58:32Z"
 

@@ -15,7 +15,8 @@ authors:
 publication_types:
 - "1"
 
-featured: false
+featured: true
+serial: 0 # Homepage order; higher values appear first.
 
 date: "2025-06-29T00:00:00"
 
