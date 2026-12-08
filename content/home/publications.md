@@ -15,6 +15,11 @@ subtitle = """*Selected Peer-Reviewed Publications and Preprints*"""
   order = "desc"
   sort_by = "Params.serial"
 
+  [content.archive]
+    enable = true
+    link = "/publications/"
+    text = "More"
+
   [content.filters]
     tag = ""
     category = ""
