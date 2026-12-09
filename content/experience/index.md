@@ -31,7 +31,7 @@ description = ""
 title = "Graduate Researcher"
 organization = "JU CIDL Research Lab"
 organization_url = "https://sites.google.com/juniv.edu/mdmusfiqueanwar/ju-cidl-lab"
-date = "July 2025-Present"
+date = "June 2025-Present"
 location = "Jahangirnagar University, Savar, Dhaka"
 logo = "cidl.png"
 description = "Conducted three research projects in NLP: Socio-Cultural Evaluation (Evaluating Bengali cultural competence of multilingual LLMs utilizing Sociopragmatics), Event Extraction (Evaluating BERT-based and decoder-only models, instruction-tuning LLMs with annotation guidelines, for robust Bangla event detection in real-world noisy text) and Mechanistic Interpretability (Mechanistic analysis of form-invariant mechanism of arithmetic neurons in LLMs across symbolic arithmetic, word problem and Python code)."
@@ -47,7 +47,7 @@ description = "Conducted literature reviews and collaborated with data scientist
 
 [[service]]
 title = "Workshop Reviewer"
-organization = "11th Workshop on Natural User-generated Text, co-located with EMNLP 2026"
+organization = "11th Workshop on Natural User-generated Text @ EMNLP 2026"
 organization_url = "https://noisy-text.github.io/2026/"
 date = "July, 2026"
 logo = ""
