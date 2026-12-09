@@ -309,6 +309,137 @@ body.dark .author-card .card-subtitle,
   color: rgba(255, 255, 255, 0.54);
 }
 
+/*************************************************
+ *  Experience Page
+ **************************************************/
+
+.experience-page {
+  padding: 2.75rem 0 4rem;
+}
+
+.experience-page__header {
+  max-width: 760px;
+  margin-bottom: 2.5rem;
+}
+
+.experience-page__header h1 {
+  margin-bottom: 0.45rem;
+}
+
+.experience-page__header p {
+  margin: 0;
+  color: rgba(0, 0, 0, 0.54);
+  font-size: 1.05rem;
+}
+
+.experience-page__section {
+  max-width: 900px;
+  margin-bottom: 2.75rem;
+}
+
+.experience-page__section h2 {
+  margin-bottom: 0.35rem;
+  padding-bottom: 0.55rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+  font-size: 1.35rem;
+}
+
+.experience-page__item {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr);
+  gap: 1.25rem;
+  padding: 1.25rem 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.experience-page__logo-wrap {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 0.2rem;
+}
+
+.experience-page__logo {
+  display: block;
+  width: 56px;
+  height: 56px;
+  object-fit: contain;
+  border-radius: 8px;
+}
+
+.experience-page__details h3 {
+  margin: 0 0 0.15rem;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.experience-page__organization,
+.experience-page__meta {
+  margin: 0;
+}
+
+.experience-page__organization {
+  font-size: 0.98rem;
+}
+
+.experience-page__meta {
+  color: rgba(0, 0, 0, 0.54);
+  font-size: 0.86rem;
+}
+
+.experience-page__description {
+  margin-top: 0.65rem;
+  font-size: 0.94rem;
+  line-height: 1.65;
+}
+
+.experience-page__description p:last-child {
+  margin-bottom: 0;
+}
+
+.experience-page__empty {
+  margin: 1rem 0 0;
+  color: rgba(0, 0, 0, 0.54);
+  font-style: italic;
+}
+
+html.dark .experience-page__header p,
+html.dark .experience-page__meta,
+html.dark .experience-page__empty,
+body.dark .experience-page__header p,
+body.dark .experience-page__meta,
+body.dark .experience-page__empty,
+.dark .experience-page__header p,
+.dark .experience-page__meta,
+.dark .experience-page__empty {
+  color: rgba(255, 255, 255, 0.54);
+}
+
+html.dark .experience-page__section h2,
+html.dark .experience-page__item,
+body.dark .experience-page__section h2,
+body.dark .experience-page__item,
+.dark .experience-page__section h2,
+.dark .experience-page__item {
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
+@media (max-width: 575.98px) {
+  .experience-page {
+    padding-top: 2rem;
+  }
+
+  .experience-page__item {
+    grid-template-columns: 48px minmax(0, 1fr);
+    gap: 0.85rem;
+  }
+
+  .experience-page__logo {
+    width: 44px;
+    height: 44px;
+  }
+}
+
 .wg-about #profile .network-icon .big-icon {
   font-size: 2rem;
 }

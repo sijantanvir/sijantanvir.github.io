@@ -23,6 +23,11 @@
   url = "publications"
   weight = 28
 
+[[main]]
+  name = "experience"
+  url = "experience"
+  weight = 30
+
 # [[main]]
 #   name = "projects"
 #   url = "projects"

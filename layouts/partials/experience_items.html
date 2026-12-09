@@ -1,0 +1,25 @@
+{{- $items := .items -}}
+{{- range $item := $items }}
+<article class="experience-page__item">
+  <div class="experience-page__logo-wrap">
+    {{- if $item.logo -}}
+    {{- with resources.Get (printf "media/icons/brands/%s" $item.logo) -}}
+    <img class="experience-page__logo" src="{{ .RelPermalink }}" alt="{{ $item.organization }} logo" loading="lazy">
+    {{- end -}}
+    {{- end -}}
+  </div>
+  <div class="experience-page__details">
+    <h3>{{ $item.title }}</h3>
+    <p class="experience-page__organization">
+      {{- with $item.organization_url }}<a href="{{ . }}" target="_blank" rel="noopener">{{ end -}}
+      {{ $item.organization }}
+      {{- with $item.organization_url }}</a>{{ end -}}
+    </p>
+    <p class="experience-page__meta">
+      <span>{{ $item.date }}</span>
+      {{ with $item.location }}<span class="middot-divider"></span><span>{{ . }}</span>{{ end }}
+    </p>
+    {{ with $item.description }}<div class="experience-page__description">{{ . | markdownify | emojify }}</div>{{ end }}
+  </div>
+</article>
+{{- end -}}

@@ -1,0 +1,36 @@
+{{- define "main" -}}
+<article class="experience-page wg-about">
+  <div class="container">
+    <div class="row">
+      <div class="col-12 col-lg-4">
+        {{ partial "experience_profile.html" . }}
+      </div>
+      <main class="col-12 col-lg-8">
+        <header class="experience-page__header">
+          <h1>{{ .Title }}</h1>
+          <p>{{ .Params.summary }}</p>
+        </header>
+
+        <section class="experience-page__section" aria-labelledby="experience-education">
+          <h2 id="experience-education">Education</h2>
+          {{ partial "experience_items.html" (dict "items" .Params.education) }}
+        </section>
+
+        <section class="experience-page__section" aria-labelledby="experience-research">
+          <h2 id="experience-research">Research</h2>
+          {{ partial "experience_items.html" (dict "items" .Params.research) }}
+        </section>
+
+        <section class="experience-page__section" aria-labelledby="experience-service">
+          <h2 id="experience-service">Service</h2>
+          {{ if .Params.service }}
+          {{ partial "experience_items.html" (dict "items" .Params.service) }}
+          {{ else }}
+          <p class="experience-page__empty">Service activities will be added here.</p>
+          {{ end }}
+        </section>
+      </main>
+    </div>
+  </div>
+</article>
+{{- end -}}
