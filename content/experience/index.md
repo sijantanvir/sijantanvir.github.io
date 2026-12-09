@@ -47,8 +47,9 @@ description = "Conducted literature reviews and collaborated with data scientist
 
 [[service]]
 title = "Workshop Reviewer"
-organization = "11th Workshop on Natural User-generated Text, colocated with EMNLP 2026"
-date = "July 2026"
+organization = "11th Workshop on Natural User-generated Text, co-located with EMNLP 2026"
+organization_url = "https://noisy-text.github.io/2026/"
+date = "July, 2026"
 logo = ""
 description = ""
 +++
