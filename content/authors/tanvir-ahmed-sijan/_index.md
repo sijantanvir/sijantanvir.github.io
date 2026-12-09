@@ -66,7 +66,7 @@ email: ""
 
 ---
 
-Hi! 👋🏻 I'm Tanvir Ahmed Sijan, currently pursuing an M.Sc. in Computer Science at [Jahangirnagar University](https://juniv.edu/) through a project-based program under the supervision of *Dr. Md. Musfique Anwar* at the [CIDL Research Lab](https://sites.google.com/juniv.edu/mdmusfiqueanwar/ju-cidl-lab), with my research focused on **Natural Language Processing**. I completed my Bachelor's degree in Civil Engineering from [Bangladesh University of Engineering and Technology](https://www.buet.ac.bd/web/).
+Hi! 👋🏻 I'm Tanvir Ahmed Sijan, currently pursuing an M.Sc. in Computer Science at [Jahangirnagar University](https://juniv.edu/) through a project-based program under the supervision of *Dr. Md. Musfique Anwar* at the [JU CIDL Research Lab](https://sites.google.com/juniv.edu/mdmusfiqueanwar/ju-cidl-lab), with my research focused on **Natural Language Processing**. I completed my Bachelor's degree in Civil Engineering from [Bangladesh University of Engineering and Technology](https://www.buet.ac.bd/web/).
 
 My research interests lie at the intersection of natural language processing, human-centered AI and
 large language model interpretability. 

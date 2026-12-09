@@ -40,10 +40,10 @@ description = "Conducted three research projects in NLP: Socio-Cultural Evaluati
 title = "Research Intern"
 organization = "Maks Inc."
 organization_url = "https://maks-inc.com/"
-date = "May-September 2025"
+date = "May-October 2025"
 location = "Dhaka, Bangladesh (HQ: Frisco, TX, USA)"
 logo = "maks.svg"
-description = "Conducted literature reviews and collaborated with data scientists and transportation engineers to analyze large-scale BRTA traffic datasets, develop vehicular emission models, perform geospatial analyses, and conduct in-person stakeholder interviews across major administrative divisions of Bangladesh; prepared technical reports for projects funded by the World Bank and Asian Development Bank."
+description = "Conducted literature reviews and collaborated with data scientists and transportation engineers to analyze large-scale BRTA traffic datasets, developed vehicular emission models, performed geospatial analyses, and conducted in-person stakeholder interviews across major administrative divisions of Bangladesh; prepared technical reports for projects funded by the World Bank and Asian Development Bank."
 
 [[service]]
 title = "Workshop Reviewer"
@@ -52,4 +52,3 @@ organization_url = "https://noisy-text.github.io/2026/"
 date = "July, 2026"
 logo = ""
 description = ""
-+++
