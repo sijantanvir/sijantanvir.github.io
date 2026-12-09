@@ -313,6 +313,55 @@ body.dark .author-card .card-subtitle,
  *  Experience Page
  **************************************************/
 
+/*************************************************
+ *  Light Mode Primary Blue
+ **************************************************/
+
+:root {
+  --primary: #104d92;
+}
+
+body:not(.dark) a,
+body:not(.dark) .btn-link,
+body:not(.dark) .btn-outline-primary,
+body:not(.dark) .text-primary {
+  color: #104d92;
+}
+
+body:not(.dark) a:hover,
+body:not(.dark) a:focus,
+body:not(.dark) .btn-link:hover,
+body:not(.dark) .btn-link:focus {
+  color: #0d417b;
+}
+
+body:not(.dark) .btn-primary,
+body:not(.dark) .btn-primary:hover,
+body:not(.dark) .btn-primary:focus,
+body:not(.dark) .btn-outline-primary:hover,
+body:not(.dark) .btn-outline-primary:focus,
+body:not(.dark) .bg-primary {
+  background-color: #104d92;
+  border-color: #104d92;
+}
+
+body:not(.dark) .btn-outline-primary {
+  border-color: #104d92;
+}
+
+body:not(.dark) .border-primary {
+  border-color: #104d92 !important;
+}
+
+body:not(.dark) #navbar-main.navbar-light .navbar-nav .nav-link:hover,
+body:not(.dark) #navbar-main.navbar-light .navbar-nav .nav-link:focus,
+body:not(.dark) #navbar-main.navbar-light .navbar-nav .nav-link.active,
+body:not(.dark) #navbar-main.navbar-light .navbar-nav .show > .nav-link,
+body:not(.dark) #navbar-main .main-menu-item ul li .nav-link:hover,
+body:not(.dark) #navbar-main .main-menu-item ul li .nav-link:focus {
+  color: #104d92 !important;
+}
+
 .experience-page {
   padding: 2.75rem 0 4rem;
 }
@@ -1252,7 +1301,7 @@ body.dark #news .section-content > ul::-webkit-scrollbar-thumb,
   margin: 0;
   padding: 0.24rem 0.57rem;
   border-radius: 8px;
-  background-color: #1565c0;
+  background-color: #104d92;
   color: #fff !important;
   font-size: 0.64rem;
   line-height: 1.2;
