@@ -1120,6 +1120,11 @@ body.dark #education.home-section,
   text-decoration: underline;
 }
 
+#bio.home-section .article-style a:hover,
+#bio.home-section .article-style a:focus {
+  text-decoration: underline;
+}
+
 html.dark #education a,
 html.dark #experience a,
 body.dark #education a,
@@ -1280,6 +1285,10 @@ body.dark #news .section-content > ul::-webkit-scrollbar-thumb,
 
 #container-publications .pub-card-thumb {
   display: none;
+}
+
+#container-publications .pub-card-title {
+  font-weight: 700;
 }
 
 #publications.home-publications-cards .pub-list-item-card .pub-card-thumb img {
